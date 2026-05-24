@@ -1,0 +1,21 @@
+.custom-range {
+    appearance: none;
+    background: transparent;
+}
+
+.custom-range::-webkit-slider-runnable-track {
+    background: rgba(255, 255, 255, 0.753);
+    height: 7px;
+    border-radius: 0 0 15px 15px;
+    cursor:pointer
+}
+
+.custom-range::-webkit-slider-thumb {
+    appearance: none;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: white;
+    margin-top: -5px;
+    cursor: pointer;
+}
